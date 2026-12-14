@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0202-happy-number](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0202-happy-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0720-longest-word-in-dictionary](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0720-longest-word-in-dictionary) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0387-first-unique-character-in-a-string](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0443-string-compression) |
@@ -99,5 +101,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 <!---LeetCode Topics End-->
