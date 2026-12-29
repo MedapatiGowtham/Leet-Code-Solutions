@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0905-sort-array-by-parity) |
 | [1004-max-consecutive-ones-iii](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1833-maximum-ice-cream-bars](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0720-longest-word-in-dictionary](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0720-longest-word-in-dictionary) |
 | [0881-boats-to-save-people](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0905-sort-array-by-parity) |
+| [1833-maximum-ice-cream-bars](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 ## Two Pointers
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0881-boats-to-save-people) |
+| [1833-maximum-ice-cream-bars](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 ## Timsort
 |  |
 | ------- |
@@ -133,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0206-reverse-linked-list) |
+## Counting Sort
+|  |
+| ------- |
+| [1833-maximum-ice-cream-bars](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1833-maximum-ice-cream-bars) |
 <!---LeetCode Topics End-->
