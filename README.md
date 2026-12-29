@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0905-sort-array-by-parity](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0905-sort-array-by-parity) |
 | [1004-max-consecutive-ones-iii](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1833-maximum-ice-cream-bars](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1833-maximum-ice-cream-bars) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/0832-flipping-an-image) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 ## Sliding Window
 |  |
 | ------- |
@@ -140,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/1833-maximum-ice-cream-bars) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/MedapatiGowtham/Leet-Code-Solutions/tree/master/2558-take-gifts-from-the-richest-pile) |
 <!---LeetCode Topics End-->
